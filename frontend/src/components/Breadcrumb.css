@@ -1,0 +1,28 @@
+.breadcrumb {
+  color: #667085;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  font-weight: 700;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.breadcrumb a {
+  color: #2764a5;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-item {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.breadcrumb-separator {
+  color: #98a2b3;
+}

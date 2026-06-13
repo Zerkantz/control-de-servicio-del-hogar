@@ -1,0 +1,65 @@
+.toolbar {
+  align-items: end;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 16px 34px rgba(31, 42, 55, 0.08);
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(220px, 1fr) minmax(180px, 260px);
+  margin-bottom: 18px;
+  padding: 16px;
+}
+
+.toolbar label {
+  color: #344054;
+  display: grid;
+  font-weight: 800;
+  gap: 8px;
+}
+
+.toolbar label > span {
+  align-items: center;
+  display: inline-flex;
+  gap: 7px;
+}
+
+.input-shell {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  color: #7a8897;
+  display: flex;
+  gap: 9px;
+  min-height: 46px;
+  padding: 0 13px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.toolbar input,
+.toolbar select {
+  background: transparent;
+  border: 0;
+  color: #1f2937;
+  font: inherit;
+  min-height: 44px;
+  padding: 0;
+  width: 100%;
+}
+
+.input-shell:focus-within {
+  border-color: #2764a5;
+  box-shadow: 0 0 0 4px rgba(39, 100, 165, 0.12);
+}
+
+.toolbar input:focus,
+.toolbar select:focus {
+  outline: none;
+}
+
+@media (max-width: 700px) {
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,60 @@
+.split-layout {
+  align-items: start;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(320px, 430px) 1fr;
+}
+
+.home-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+
+.home-card {
+  align-items: flex-start;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 14px 30px rgba(31, 42, 55, 0.08);
+  color: var(--ink);
+  cursor: pointer;
+  display: grid;
+  gap: 8px;
+  min-height: 155px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.home-card .icon {
+  color: var(--primary);
+}
+
+.home-card strong {
+  font-size: 1.05rem;
+}
+
+.home-card span,
+.home-card small {
+  color: var(--muted);
+  font-weight: 750;
+}
+
+.home-card:hover,
+.home-card.active {
+  border-color: rgba(23, 107, 135, 0.42);
+  box-shadow: 0 20px 42px rgba(31, 42, 55, 0.12);
+  transform: translateY(-2px);
+}
+
+.home-card:hover .icon,
+.home-card.active .icon {
+  animation: iconFloat 760ms ease;
+}
+
+@media (max-width: 860px) {
+  .split-layout {
+    grid-template-columns: 1fr;
+  }
+}

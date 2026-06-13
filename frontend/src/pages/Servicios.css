@@ -1,0 +1,38 @@
+.context-pill {
+  align-items: center;
+  background: #e8f3f6;
+  border-radius: 8px;
+  color: var(--primary-dark);
+  display: inline-flex;
+  font-weight: 850;
+  gap: 8px;
+  padding: 11px 12px;
+}
+
+.service-list {
+  display: grid;
+  gap: 12px;
+}
+
+.service-card {
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 14px 30px rgba(31, 42, 55, 0.08);
+  display: grid;
+  gap: 14px;
+  grid-template-columns: auto 1fr auto;
+  padding: 16px;
+}
+
+.service-card strong,
+.service-card span {
+  display: block;
+}
+
+.service-card span,
+.service-card small {
+  color: var(--muted);
+  font-weight: 750;
+}
